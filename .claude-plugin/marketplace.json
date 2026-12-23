@@ -1,0 +1,16 @@
+{
+  "name": "mirrorsay-skills",
+  "owner": {
+    "name": "MirrorSay"
+  },
+  "plugins": [
+    {
+      "name": "mirrorsay",
+      "source": "./",
+      "description": "Practise English standups with MirrorSay · 像话口语."
+    }
+  ],
+  "metadata": {
+    "description": "English speaking practice for everyday work, by MirrorSay."
+  }
+}

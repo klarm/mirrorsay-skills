@@ -1,0 +1,6 @@
+昨天我重构了登录流程。
+I refactored the sign-in flow yesterday.
+今天我会接着做支付集成。
+Today I'll keep working on the payment integration.
+我还在等对方提供测试账号。
+I'm still waiting for a test account from the provider.
